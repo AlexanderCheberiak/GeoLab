@@ -142,6 +142,7 @@ def plot_results(points, hull, rect):
     plt.legend()
     plt.title("Опукла оболонка та найбільший вписаний прямокутник")
     plt.grid(True)
+    //plt.gca().set_aspect('equal', adjustable='box')
     plt.show()
 
 if __name__ == "__main__":
@@ -153,7 +154,7 @@ if __name__ == "__main__":
     points = []
 
     if choice == '1':
-        filename = input("Введіть ім'я файлу (наприклад, data.txt): ")
+        filename = input("Введіть ім'я файлу(наприклад, data.txt): ")
         if os.path.exists(filename):
             points = read_points_from_file(filename)
             print(f"Успішно зчитано {len(points)} точок.")
